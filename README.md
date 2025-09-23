@@ -39,6 +39,14 @@ The cafe sales project demonstrates robust data cleaning and exploratory analysi
 - **Data Cleaning:** Created a staging table, removed duplicates, handled missing/unknown values, standardized date formats, and engineered new time-based features.
 - **Exploratory Analysis:** Analyzed sales by item, time period, location, and revenue patterns. Identified busiest periods, most popular products, and compared in-store vs. takeaway sales
 
+---
+
+### **5. HR Analytics Dashboard (Power BI & Power Query)
+Description:
+This dashboard was developed in Power BI, with all data cleaning and transformation performed using Power Query. It provides actionable insights into workforce metrics such as employee turnover, headcount trends, diversity, and performance indicators. The dashboard enables HR teams and leadership to monitor key HR KPIs, identify trends, and make data-driven decisions to improve organizational effectiveness. Interactive filters allow users to drill down by department, role, and time period for tailored analysis.
+
+
+
 **Tools & Techniques Used:**
 - **Looker:** Interactive dashboard creation and data visualization.
 - **Power BI & Power Query:** Data cleaning, transformation, and advanced analytics.
