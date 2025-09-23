@@ -1,6 +1,8 @@
 
 ## **Adam Jones – Data Portfolio**
 
+NOTE: These are currently the only projects I am able to share. 
+
 ---
 
 ### **1. Technology Usage & Trends Dashboard (Looker)**
