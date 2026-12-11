@@ -1,56 +1,29 @@
+# Data Analytics Portfolio
 
-## **Adam Jones – Data Portfolio**
+Dashboards and SQL work by Adam Jones, covering HR, hiring, healthcare, technology trends and retail sales. Each project has its own page with screenshots, what it answers and what it shows.
 
-NOTE: These are currently the only projects I am able to share. 
+## Projects
 
----
+| | Project | Tools | What it shows |
+|---|---|---|---|
+| [<img src="projects/hr-analytics-power-bi/images/overview.png" width="220">](projects/hr-analytics-power-bi) | **[HR Analytics](projects/hr-analytics-power-bi)** | Power BI, Power Query | Headcount, demographics, performance ratings and what drives attrition. |
+| [<img src="projects/job-market-power-bi/images/skills-overview.png" width="220">](projects/job-market-power-bi) | **[Data Science Job Market](projects/job-market-power-bi)** | Power BI, Power Query | Job postings, the skills employers ask for, and company and pay breakdowns. |
+| [<img src="projects/hospital-benchmarking-power-bi/images/los-comparison.png" width="220">](projects/hospital-benchmarking-power-bi) | **[Hospital Benchmarking](projects/hospital-benchmarking-power-bi)** | Power BI, Power Query | Length of stay and cost per discharge across New York hospitals, with key influencers. |
+| [<img src="projects/technology-trends-cognos/images/current-usage.png" width="220">](projects/technology-trends-cognos) | **[Technology Trends](projects/technology-trends-cognos)** | IBM Cognos Analytics | The languages, databases and platforms developers use now and want next. |
+| [`SQL`](projects/cafe-sales-sql) | **[Cafe Sales](projects/cafe-sales-sql)** | SQL (MySQL) | Cleaning a messy sales table, then finding the best items, days and channels. |
 
-### **1. Technology Usage & Trends Dashboard (Looker)**
+## Skills shown
+- **Power BI and Power Query:** data cleaning and transformation, multi-page dashboards, filters, key influencers.
+- **IBM Cognos Analytics:** interactive dashboards from survey data.
+- **SQL:** staging tables, data cleaning, feature engineering, exploratory analysis.
 
-**Description:**  
-This dashboard, created in Looker, visualizes current and future technology trends based on survey data. It highlights the most popular programming languages, databases, and platforms, as well as demographic breakdowns by gender, country, age, and education level. The dashboard enables interactive exploration and supports strategic technology decisions
-
----
-
-### **2. Data Science Job Market Insights (Power BI & Power Query)**
-
-**Description:**  
-Built in Power BI, this dashboard provides a comprehensive overview of the data science job market. All data was cleaned and transformed using Power Query. Key features include:
-- Job posting trends over time and by position level.
-- Most in-demand skills for data science roles.
-- Company and industry breakdowns, including average pay and experience requirements.
-- Interactive filters for job title, company, industry, and date range
-
----
-
-### **3. Hospital Performance & Benchmarking (Power BI & Power Query)**
-
-**Description:**  
-This Power BI dashboard analyzes hospital performance and benchmarking metrics, with all data preparation performed in Power Query. It includes:
-- Length of stay (LOS) and discharge comparisons across hospitals.
-- Cost per discharge analysis and key influencers.
-- Detailed hospital profiles with benchmarking against overall averages.
-- Interactive exploration by hospital, health service area, and diagnosis
-
----
-
-### **4. Cafe Sales Data Cleaning & Exploratory Analysis (SQL)**
-
-**Description:**  
-The cafe sales project demonstrates robust data cleaning and exploratory analysis using SQL:
-- **Data Cleaning:** Created a staging table, removed duplicates, handled missing/unknown values, standardized date formats, and engineered new time-based features.
-- **Exploratory Analysis:** Analyzed sales by item, time period, location, and revenue patterns. Identified busiest periods, most popular products, and compared in-store vs. takeaway sales
-
----
-
-### **5. HR Analytics Dashboard (Power BI & Power Query)
-Description:
-This dashboard was developed in Power BI, with all data cleaning and transformation performed using Power Query. It provides actionable insights into workforce metrics such as employee turnover, headcount trends, diversity, and performance indicators. The dashboard enables HR teams and leadership to monitor key HR KPIs, identify trends, and make data-driven decisions to improve organizational effectiveness. Interactive filters allow users to drill down by department, role, and time period for tailored analysis.
-
-
-
-**Tools & Techniques Used:**
-- **Looker:** Interactive dashboard creation and data visualization.
-- **Power BI & Power Query:** Data cleaning, transformation, and advanced analytics.
-- **SQL:** Data cleaning, feature engineering, and exploratory data analysis.
-- **Python:** Although not able to share, I do also have good Python programming skills, including experience with data analysis, automation, and building custom solutions for data-driven projects.
+## Repository layout
+```
+projects/
+  hr-analytics-power-bi/
+  job-market-power-bi/
+  hospital-benchmarking-power-bi/
+  technology-trends-cognos/
+  cafe-sales-sql/
+pdf-exports/        Full-page PDF exports of the dashboards
+```
